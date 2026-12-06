@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms terra_kit_reentrancy_blocked
+#print axioms terra_kit_underpaid_rejected
+#print axioms terra_kit_zero_owner_rejected
+#print axioms terra_kit_mint_preserves_cap
+#print axioms terra_kit_mint_conserves_supply_diff
+end LeanVerify
